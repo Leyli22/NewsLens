@@ -1,0 +1,10 @@
+event,source_a,source_b,similarity
+Ebola outbreak,BBC,CNN,0.7086
+Ebola outbreak,BBC,Reuters,0.8938
+Ebola outbreak,CNN,Reuters,0.7599
+Russia-Ukraine peace talks in Abu Dhabi,BBC,CNN,0.5801
+Russia-Ukraine peace talks in Abu Dhabi,BBC,Reuters,0.7209
+Russia-Ukraine peace talks in Abu Dhabi,CNN,Reuters,0.5789
+US midterm elections,BBC,CNN,0.4987
+US midterm elections,BBC,Reuters,0.7234
+US midterm elections,CNN,Reuters,0.532
